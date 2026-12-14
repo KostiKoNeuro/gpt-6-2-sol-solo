@@ -20,3 +20,9 @@ GPT-6.2 Sol в родном Codex на максимальных размышле
 The model files are unchanged. Pip is a ready Windows 10/11 app: unzip `pip-desktop-pet.zip` and double-click `Pip.exe`.
 
 [Telegram](https://t.me/kostik_neuro) · [YouTube](https://www.youtube.com/@kosti_neuro)
+
+## License · Лицензия
+
+© 2026 Ботанутый Костя. All rights reserved. Play and read the code freely; copying, re-uploading the games to other sites (Yandex Games, Poki, CrazyGames, itch.io…) or selling them needs written permission. Details and third-party licenses: [LICENSE](LICENSE). Original: https://rating.kostya.app
+
+Играть и смотреть код можно; копировать, перезаливать игры на другие площадки и продавать — только с письменного разрешения. Подробно: [LICENSE](LICENSE).

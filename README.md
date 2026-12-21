@@ -1,5 +1,7 @@
 # GPT-6.2 Sol: пять тестов / five tests
 
+**📺 YouTube-канал / YouTube channel:** [Ботанутый Костя](https://www.youtube.com/@kosti_neuro)
+
 [Играть и скачать результаты (RU)](https://kostikoneuro.github.io/gpt-6-2-sol-solo/?lang=ru) · [Play the results (EN)](https://kostikoneuro.github.io/gpt-6-2-sol-solo/?lang=en)
 
 GPT-6.2 Sol в родном Codex на максимальных размышлениях: пять заданий, по одному промпту, без правок, не больше часа на каждое. Все пять уложились. Оценка в ролике 43,5/50.
